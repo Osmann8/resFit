@@ -36,10 +36,12 @@ vm.runInContext(`
   assert.equal(new Set(Object.values(frames)).size, raw.length)
   assert.equal(templates.length, 27)
   const ids = trials.map(row => row[0])
-  assert.equal(ids.length, 211)
+  assert.equal(ids.length, 301)
+  assert.equal(trials.filter(row=>row[1]==='1').length, 66)
   assert.equal(trials.filter(row=>row[1]==='2').length, 57)
   assert.equal(trials.filter(row=>row[1]==='6').length, 50)
   assert.equal(trials.filter(row=>row[1]==='7').length, 40)
+  assert.equal(trials.filter(row=>row[1]==='8').length, 40)
   const steroids = trials.filter(row => row[1] === '5')
   assert.equal(steroids.length, 18)
   const citedIds = new Set(ids)
@@ -95,7 +97,7 @@ vm.runInContext(`
       assert.equal(cards.split('data-study=').length - 1, expected.length)
       for (const [id] of expected) assert.ok(cards.includes('href="#research/' + id + '"'), id)
     }
-    for (const cat of [2, 6, 7]) {
+    for (const cat of [1, 2, 6, 7, 8]) {
       selectStudyTopic(cat)
       const entries = trials.filter(row => +row[1] === cat)
       const options = document.querySelector('#body').innerHTML
