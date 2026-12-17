@@ -1,8 +1,7 @@
 // PMID, focus, author, participants, duration, publication, question, answer, method, limitation, optional chart and PMCID.
 Object.assign(studyFocus,{
   26817506:'diet',33599941:'plant',24477298:'breakfast',28978542:'meal',
-  31105044:'diet',42442697:'diet',40796095:'diet',
-  24015719:'whey',23486511:'whey',25926415:'night'
+  31105044:'diet',24015719:'whey',23486511:'whey',25926415:'night'
 })
 addBriefs('2', [
   ["23459753", "meal", "Areta · 2013", "24", "12 saat/12 hours",
@@ -342,5 +341,39 @@ addBriefs('2', [
     "Yokuş aşağı koşudan sonra içeceğin zamanı ağrıyı azalttı mı?/Did drink timing reduce soreness after downhill running?",
     "Protein ve karbonhidrat karışımını koşu öncesi ve sırasında ya da sonrasında içmek ertesi günkü kas ağrısında veya koşu süresinde net fark yaratmadı./Taking protein and carbohydrate before and during the run or afterward did not clearly change next-day soreness or running time.",
     "Dokuz sporcu 30 dakika yokuş aşağı koştu. Sonrasında içen gruba içecek koşu biter bitmez ve 30 dakika sonra verildi. Ertesi gün yaklaşık 2,4 km koştular./Nine athletes ran downhill for 30 minutes. The post-run condition supplied drinks immediately and 30 minutes later. They ran about 2.4 km the next day.",
-    "İki zamanlama da kalorisiz içecekle karşılaştırıldı. Deneyin odağı 24 saatlik toparlanmaydı./Both schedules were compared with a calorie-free drink. The focus was 24-hour recovery."]
+    "İki zamanlama da kalorisiz içecekle karşılaştırıldı. Deneyin odağı 24 saatlik toparlanmaydı./Both schedules were compared with a calorie-free drink. The focus was 24-hour recovery."],
+  ["40335157", "bcHydr", "Vieira · 2025", "28", "12 hafta/12 weeks",
+    "Impact of Overnight Fasted State Versus Fed State on Adaptations to Resistance Training: A Randomized Clinical Trial",
+    "Sabah aç karnına ağırlık çalışmak kas ve kuvvet artışını azaltır mı?/Does lifting after an overnight fast reduce muscle and strength gains?",
+    "Hayır. Günlük toplam kalori dengede tutulduğunda 12 hafta sonunda gece açlığıyla çalışanlar ile antrenmandan 1-2 saat önce karbonhidrat ağırlıklı öğün yiyenler neredeyse aynı gelişimi gösterdi. Ön uyluk kas kalınlığı aç grupta 1,21 cm, tok grupta 1,18 cm arttı; diz açma maksimumu (28,53 ve 29,31 kg), bench press maksimumu ve kas gücü artışında da gruplar arası anlamlı fark çıkmadı./No. With matched isocaloric guidance over 12 weeks, lifting after an overnight fast produced nearly identical gains to eating a carbohydrate-rich meal 1-2 hours beforehand. Quadriceps thickness rose 1.21 cm fasted versus 1.18 cm fed; knee-extension 1RM (28.53 vs 29.31 kg), bench press 1RM and power gains also showed no significant between-group differences.",
+    "28 genç yetişkin gece açlığıyla ağırlık (15 kişi) veya öğün sonrası ağırlık (13 kişi) gruplarına ayrıldı. İki grup da 12 hafta boyunca haftada 2 gün çalıştı; ultrason, DXA (vücut taraması), 1RM ve güç testleri yapıldı./Twenty-eight young adults were randomized to fasted lifting (15) or fed lifting (13) twice weekly for 12 weeks with isocaloric guidance. Ultrasound thickness, DXA, 1RM and power were tested pre and post.",
+    "Antrenman sıklığı haftada yalnızca 2 gündü ve katılımcılar ileri düzey sporcu değildi. Çok uzun, yüksek hacimli veya profesyonel seanslarda antrenman öncesi öğün daha önemli olabilir./Training frequency was only twice per week in non-elite young adults. Longer, higher-volume or high-level sessions may rely more on a pre-workout meal.",
+    "Ön uyluk kas kalınlığı artışı/Quadriceps thickness gain",
+    "Gece açlığıyla (aç)/Overnight fasted~1.21~cm;Öğün sonrası (tok)/Fed state~1.18~cm"],
+  ["30450056", "bcHydr", "Barley · 2018", "14", "2 seans/2 sessions",
+    "Acute Dehydration Impairs Endurance Without Modulating Neuromuscular Function",
+    "Kilo düşmek için %3 susuz kalıp 3 saatte suyu geri almak performansı kurtarır mı?/After losing 3% body mass to dehydration, does 3 hours of drinking restore performance?",
+    "Hayır. Sıcak odada vücut ağırlığının %3,2’sini kaybeden (75 kg bir sporcuda ~2,4 kg) dövüşçüler, 3 saat serbest su ve yemekle kilolarını ve kan göstergelerini normale döndürdü. Tek seferlik tepe kuvvet etkilenmedi ancak maksimumun %85’inde yapılan tükenişe kadar diz açma tekrarları hâlâ %28 daha azdı ve yorgunluk hissi daha yüksekti; üstelik sinir-kas ölçümlerinde bozulma yoktu, yani düşüşü artan yorgunluk algısı yönlendirdi./No. Combat athletes who lost 3.2% of body mass in heat (roughly 2.4 kg for a 75 kg athlete) restored body mass and blood markers during 3 hours of free eating and drinking. Peak torque was unaffected, yet they still completed 28% fewer knee extensions at 85% of maximal force and felt more fatigued, with no drop in central or peripheral neuromuscular markers.",
+    "Kilo düşmeye alışkın 14 dövüş sporcusu ayrı günlerde 3 saat 40 °C sıcakta terleyerek susuz bırakıldı veya 25 °C serin ortamda kaldı. 3 saatlik serbest sıvı-besin alımının ardından tükenişe kadar %85 MVIC (maksimum istemli kasılma) testi yapıldı./Fourteen combat-sport athletes completed 3 hours of passive heating (40 °C) or thermoneutral control (25 °C) on separate days, followed by 3 hours of ad libitum food and fluid before a fatiguing 85% MVIC (maximal voluntary contraction) knee-extension test.",
+    "Toparlanma süresi yalnızca 3 saatti ve sıvı miktarı serbest bırakılmıştı. Tartıdaki kilonun geri gelmesi, kas dayanıklılığının da tamamen döndüğü anlamına gelmez./Recovery lasted only 3 hours with self-selected intake. Seeing scale weight return does not mean muscular endurance has fully recovered.",
+    "",
+    "",
+    "PMC6224374"],
+  ["38004153", "bcHydr", "Ly · 2023", "26", "3 seans/3 sessions",
+    "Post-Exercise Rehydration in Athletes: Effects of Sodium and Carbohydrate in Commercial Hydration Beverages",
+    "Çok terledikten sonra sade su mu, spor içeceği mi, elektrolitli ORS mi daha iyi tutunur?/After heavy sweating, is plain water, a sports drink or oral rehydration solution retained best?",
+    "Elektrolit ve karbonhidrat içeren içecekler sade sudan açıkça daha iyi tutundu. Vücut ağırlığının %2,6’sını terle kaybettikten sonra (75 kg biri için ~2 L) kaybedilen sıvı kadar içildiğinde 3,5 saat sonunda oral rehidrasyon çözeltisi (ORS: litrede 45 mmol sodyum, %2,5 karbonhidrat) %76,9, spor içeceği (18 mmol sodyum, %6 karbonhidrat) %73,9 oranında vücutta kaldı; sade suda bu oran %58,1’de kaldı. Ayrıca ilk 60 dakikada idrarla sıvı kaybını anlamlı biçimde azaltan tek içecek ORS oldu./Electrolyte-carbohydrate drinks were retained far better than plain water. After sweating out 2.6% of body mass (roughly 2 L for a 75 kg athlete) and replacing 100% of the loss, fluid retention at 3.5 hours was 76.9% for oral rehydration solution (ORS: 45 mmol sodium per L, 2.5% carb) and 73.9% for the sports drink (18 mmol sodium per L, 6% carb), versus 58.1% for plain water. Only ORS significantly suppressed urine loss in the first 60 minutes.",
+    "26 sporcu üç ayrı günde su içmeden 90 dakika aralıklı egzersiz yaparak %2,6 ağırlık kaybetti. Çift kör, seçkisiz sırayla ORS, spor içeceği veya sade su içip 3,5 saat boyunca sıvı tutulumu izlendi./Twenty-six athletes performed three 90-minute interval sessions without drinking to lose 2.6% body mass. In a randomized double-blind crossover, they drank ORS, sports drink or plain water and were tracked for 3.5 hours.",
+    "İçecekler yanında yiyecek olmadan verildi. Normal bir öğünle birlikte tuz alındığında sade suyun tutulumu da yükselir./Drinks were given without solid food. Eating a normal salty meal alongside plain water also improves fluid retention.",
+    "3,5 saat sonunda vücutta tutulan sıvı/Fluid retained at 3.5 hours",
+    "Oral rehidrasyon (ORS)/Oral rehydration (ORS)~76.9~%;Spor içeceği/Sports drink~73.9~%;Sade su/Plain water~58.1~%",
+    "PMC10674530"],
+  ["29239983", "bcHydr", "Green · 2018", "9", "2 seans/2 sessions",
+    "Effects of 2% Dehydration on Lactate Concentration During Constant-Load Cycling",
+    "Yalnızca %2 susuzluk aynı antrenmanı ne kadar daha zorlaştırır?/How much harder does the same workout feel with just 2% dehydration?",
+    "Belirgin biçimde daha zorlaştırır. Bir önceki akşam sıcak banyoyla vücut ağırlığının %2’sini kaybeden (80 kg biri için 1,6 kg) sporcular, ertesi gün aynı sabit yükte 40 dakika bisiklet sürerken litrede daha yüksek kan laktatı (4,1’e karşı 3,5 mmol), daha yüksek nabız (dakikada 167’ye karşı 158 atım) ve 0,4 °C daha yüksek iç vücut sıcaklığı gösterdi. 10 üzerinden seans zorluk puanı (RPE) 5,3’ten 7,7’ye fırladı, toparlanma hissi ise 9,0’dan 6,4’e düştü./Markedly harder. After losing 2% of body mass the previous evening (1.6 kg for an 80 kg person), riders cycling 40 minutes at the same constant load had higher blood lactate (4.1 vs 3.5 mmol per L), higher heart rate (167 vs 158 beats per min) and 0.4 °C higher core temperature. Session rating of perceived exertion (RPE, out of 10) jumped from 5.3 to 7.7, and perceived recovery fell from 9.0 to 6.4.",
+    "Fit 9 erkek iki ayrı günde yeterli sıvılı olarak veya önceki akşam pasif sıcak su banyosuyla %2 su kaybetmiş halde 40 dakika sabit yük bisiklet sürdü. Laktat, nabız, vücut ısısı ve RPE ölçüldü./Nine fit men completed two 40-minute constant-load cycling trials: hydrated or after previous-evening water-bath dehydration of 2% body mass. Lactate, heart rate, temperature and RPE were recorded.",
+    "9 kişilik bu deneyde susuzluk egzersizle değil sıcak banyoyla oluşturuldu ve yalnız bisiklet testi yapıldı. Yine de hafif susuzluğun aynı antrenmanı çok daha yıpratıcı hissettirdiğini net gösterir./This 9-man trial induced dehydration via a warm bath and tested cycling only. Still, it clearly shows how mild dehydration makes the exact same workload feel far more taxing.",
+    "Seans zorluk puanı (10 üzerinden)/Session RPE (out of 10)",
+    "%2 susuz/2% dehydrated~7.7;Yeterli sıvılı/Euhydrated~5.3"]
 ])

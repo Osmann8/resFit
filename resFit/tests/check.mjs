@@ -36,12 +36,20 @@ vm.runInContext(`
   assert.equal(new Set(Object.values(frames)).size, raw.length)
   assert.equal(templates.length, 27)
   const ids = trials.map(row => row[0])
-  assert.equal(ids.length, 283)
+  assert.equal(ids.length, 481)
   assert.equal(trials.filter(row=>row[1]==='1').length, 60)
-  assert.equal(trials.filter(row=>row[1]==='2').length, 56)
+  assert.equal(trials.filter(row=>row[1]==='2').length, 58)
+  assert.equal(trials.filter(row=>row[1]==='3').length, 14)
+  assert.equal(trials.filter(row=>row[1]==='4').length, 32)
   assert.equal(trials.filter(row=>row[1]==='6').length, 46)
   assert.equal(trials.filter(row=>row[1]==='7').length, 36)
   assert.equal(trials.filter(row=>row[1]==='8').length, 38)
+  assert.equal(trials.filter(row=>row[1]==='9').length, 28)
+  assert.equal(trials.filter(row=>row[1]==='10').length, 48)
+  assert.equal(trials.filter(row=>row[1]==='11').length, 24)
+  assert.equal(trials.filter(row=>row[1]==='12').length, 28)
+  assert.equal(trials.filter(row=>row[1]==='13').length, 25)
+  assert.equal(trials.filter(row=>row[1]==='14').length, 26)
   const steroids = trials.filter(row => row[1] === '5')
   assert.equal(steroids.length, 18)
   const citedIds = new Set(ids)
@@ -97,7 +105,7 @@ vm.runInContext(`
       assert.equal(cards.split('data-study=').length - 1, expected.length)
       for (const [id] of expected) assert.ok(cards.includes('href="#research/' + id + '"'), id)
     }
-    for (const cat of [1, 2, 6, 7, 8]) {
+    for (const cat of [1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14]) {
       selectStudyTopic(cat)
       const entries = trials.filter(row => +row[1] === cat)
       const options = document.querySelector('#body').innerHTML

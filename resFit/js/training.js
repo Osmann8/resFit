@@ -1,9 +1,9 @@
 // Each row stores the trial, followed by the two languages of each reader section.
 const setPaper='1997148'
 const addedTrials=[]
-function experiment(header,title,content){
+function experiment(header,title,content,cat='3'){
  const [id,author,n,w]=header.split('|')
- addedTrials.push(registerTrial([id,author,n,w+' hafta/'+w+' weeks','3'].join('|'),title,content))
+ addedTrials.push(registerTrial([id,author,n,w+' hafta/'+w+' weeks',cat].join('|'),title,content))
 }
 experiment('1997148|Ostrowski · 1997|27|10','The Effect of Weight Training Volume on Hormonal Output and Muscular Size and Function',`
 Hareket başına 1, 2 veya 4 set yapmak neyi değiştirdi?/What changed with one, two or four sets per exercise?
@@ -80,7 +80,7 @@ Kol odaklı programda iki güne doğrudan kol çalışmasıyla başlıyoruz. Bu 
 Sıralama/Order
 Önce bench/Bench first;Önce curl/Curl first;Kontrol/Control
 `)
-experiment('35819335|Maeo · 2023|21|12','Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position',`
+addedTrials.push(registerTrial('35819335|Maeo · 2023|21|12 hafta/12 weeks|10','Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position',`
 Arka kol için baş üstü mü, aşağı itiş mi?/Overhead extensions or pushdowns?
 Aynı kişinin iki kolu farklı açılarda çalıştı. Daha düşük ağırlık kullanılan taraf daha fazla büyüdü./Two arm positions in the same person. The arm using less weight grew more.
 12 haftada dirseğini başının üzerinde açan kolda arka kol kası ortalama %19,9 büyüdü. Üst kolu gövdenin yanında tutan tarafta artış %13,9 oldu./Total triceps volume increased by an average of 19.9% overhead and 13.9% with the arm by the side.
@@ -94,8 +94,8 @@ Uzun başta da baş üstü lehine fark görüldü. Ortalama artışlar %28,9 ve 
 Baş üstü pozisyonu rahat geliyorsa programına almayı düşünebilirsin. Omuzda ağrıya rağmen bu açıyı zorlamak için bir gerekçe yok./If the overhead position is comfortable, consider including it. There is no reason to force the angle through shoulder pain.
 Arka kol hacmindeki artış/Increase in triceps volume
 Baş üstü/Overhead~19.9~%;Gövde yanında/By the torso~13.9~%
-`)
-experiment('33009197|Maeo · 2021|20|12','Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths',`
+`))
+addedTrials.push(registerTrial('33009197|Maeo · 2021|20|12 hafta/12 weeks|10','Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths',`
 Leg curl oturarak mı, yüzüstü mü?/Seated or lying leg curls?
 Diz iki harekette de bükülüyor. Kalçanın açısı arka bacağın gelişimini değiştiriyor mu?/Both bend the knee. Does hip position change hamstring growth?
 12 hafta boyunca oturarak leg curl yapan bacakta arka uyluk kasları toplam %14, yüzüstü yapan bacakta %9 büyüdü. Fark her kasta görülmedi./Total hamstring volume grew more on the seated side. The advantage varied by muscle.
@@ -109,7 +109,7 @@ Deneyin ikinci kısmında zorlayıcı bir indirme çalışmasının ardından ik
 İki makineye de erişimin varsa oturarak yapılan sürüm bu deneyde avantajlıydı. Yüzüstü çalışan bacak da büyüdü./With access to both machines, the seated version has support here. The prone leg also grew.
 Arka uyluk hacmindeki artış/Hamstring volume gain
 Oturarak/Seated~14~%;Yüzüstü/Prone~9~%
-`)
+`))
 addedTrials.push(registerTrial('31230110|Kubo · 2019|17|10 hafta/10 weeks|8','Effects of squat training with different depths on lower limb muscle volumes',`
 Squatta ne kadar aşağı inmek fark yaratır?/Does squat depth matter?
 Tam ve yarım squat, kalça ve ön uylukta farklı sonuçlar verdi./Full and half squats showed different patterns for glutes and thighs.
@@ -125,7 +125,7 @@ Kalça gelişimi önceliğinse kontrol edebildiğin rahat hareket aralığını 
 Büyük kalça kası hacmindeki artış/Gluteus maximus volume gain
 Tam squat/Full squat~6.7~%;Yarım squat/Half squat~2.2~%
 `))
-experiment('38156065|Kinoshita · 2023|14|12','Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training',`
+addedTrials.push(registerTrial('38156065|Kinoshita · 2023|14|12 hafta/12 weeks|10','Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training',`
 Baldır için ayakta mı, oturarak mı?/Standing or seated calf raises?
 Dizi bükünce baldırdaki iki kas neden farklı tepki veriyor?/Why might two calf muscles react differently to bending the knee?
 12 haftada baldırın dışta kalan yüzeysel kas bölümü ayakta çalışan bacakta %12,4, oturarak çalışan bacakta %1,7 büyüdü. Daha derindeki kas iki yöntemde benzer gelişti./Standing produced more growth in the superficial calf muscle. The deeper soleus showed no clear difference between methods.
@@ -139,8 +139,8 @@ Bu yüzdeler tüm baldır çevresindeki artış değildir. Deney yalnızca 14 ye
 Tek bir hareket seçeceksen ve yüzeydeki baldır kası önceliğinse bu deney ayakta versiyonu destekliyor. Oturarak da soleus çalıştı./If choosing one exercise for the superficial calf, this trial supports standing. Seated raises still trained the soleus.
 Dış gastroknemius hacmindeki artış/Lateral gastrocnemius volume gain
 Ayakta/Standing~12.4~%;Oturarak/Seated~1.7~%
-`)
-experiment('37461495|Plotkin · 2023|34|9','Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift',`
+`))
+addedTrials.push(registerTrial('37461495|Plotkin · 2023|34|9 hafta/9 weeks|10','Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift',`
 Kalça için hip thrust mı, squat mı?/Hip thrust or squat for glutes?
 İlk gün daha yüksek kas aktivitesi gösteren hareket, dokuz hafta sonra daha çok büyüme sağladı mı?/Did the lift with more muscle activity on day one produce more growth after nine weeks?
 Dokuz haftada squat ve hip thrust kalçayı benzer ölçüde büyüttü. Squat yapanların bacaklarının ön ve iç kısımları daha çok gelişti./Glute growth was similar. Front and inner thigh growth favored squats.
@@ -154,7 +154,7 @@ Dokuz haftalık benzer sonuçlar yıllar boyunca veya deneyimli sporcularda bire
 Bacakları da geliştirmek istiyorsan squat verimli bir seçim olabilir. Sadece bir seansta kası ne kadar hissettiğine bakarak uzun dönem sonuç çıkarma./Squats can be efficient if you also want thigh growth. A single session’s sensation cannot establish long-term growth.
 Hareket/Exercise
 Barla squat/Back squat;Barla kalça itiş/Barbell hip thrust
-`)
+`))
 trials.splice(1,0,...addedTrials)
 function relatedSets(){
  return readBlock('Set, ağırlık ve tükenişi ayrı değerlendir/Separate sets, load and failure','<div class="citations">'+['22518835','30153194','38393985','37796222'].map(id=>'<a href="#research/'+id+'" data-study="'+id+'">'+L(reading[id][0])+'</a>').join('')+'</div>')

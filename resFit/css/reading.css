@@ -1,6 +1,7 @@
 .tone1{--tint:#c1fa52}.tone2{--tint:#ffbd77}.tone3{--tint:#96caff}.tone4{--tint:#c4acff}.tone5{--tint:#ffab9e}
 .study-tools,.study-tools .tabs{flex-wrap:wrap}
 .tone6{--tint:#72e3cf}.tone7{--tint:#ffe487}.tone8{--tint:#f5a3e0}
+.tone9{--tint:#ff9f7f}.tone10{--tint:#8ce071}.tone11{--tint:#80d8ff}.tone12{--tint:#ff8ab8}.tone13{--tint:#ffd08a}.tone14{--tint:#b8b5ff}
 .focus-select{max-width:100%;margin-bottom:18px}
 .study-tools .count{white-space:nowrap}
 .studies-note{margin:0 0 22px;line-height:1.6;color:#d4d7dd;max-width:78ch}

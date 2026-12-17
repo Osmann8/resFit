@@ -4,8 +4,8 @@ Türkçe ve İngilizce egzersiz kütüphanesi, antrenman programları ve spor ar
 
 - 16 kategoride 160 hareket, harekete özgü görseller ve form animasyonları
 - Üç seviye ve bölge önceliklerine göre 27 antrenman programı
-- Kaynak bağlantıları ve karşılaştırmalarla 283 araştırma
-- Hipertrofi, antrenman teknikleri, protein ve beslenme, powerlifting ve kreatin-supplementler kategorilerinde alt konu filtreleri
+- Kaynak bağlantıları ve karşılaştırmalarla 481 araştırma
+- 14 araştırma kategorisi; Antrenman ve Steroidler dışındaki 12 kategoride alt konu filtreleri (kreatin ve supplementler, protein ve beslenme, uyku ve toparlanma, hipertrofi, antrenman teknikleri, powerlifting, bulk ve cut, kas gruplarına özel, form ve biyomekanik, kardiyo ve yağ yakımı, ekipman ve sakatlıklar, diğer konular)
 - Steroidler filtresinde 21 yayından derlenen 18 araştırma yazısı
 - Egzersiz ve program kaydetme, dil seçimi ve kafein zamanlama hesaplayıcısı
 
@@ -43,7 +43,7 @@ Tarayıcıda [FORMA](http://127.0.0.1:8080/) sayfasını aç. Uygulama için der
 | `js/science.js`, `js/programs.js` | Kaynaklar, puanlar, programlar ve görsel eşlemeleri |
 | `js/trials.js`, `js/reading.js`, `js/training.js`, `js/caffeine.js`, `js/studies.js` | Araştırma verileri, okuma sayfaları ve kafein hesaplayıcısı |
 | `js/steroids.js` | Anabolik androjenik steroid araştırmaları ve aynı katılımcı grubundan çıkan ek yayınlar |
-| `js/briefs.js`, `js/hypertrophy.js`, `js/techniques.js`, `js/nutrition.js`, `js/powerlifting.js`, `js/supplements.js` | Hipertrofi, antrenman teknikleri, beslenme, powerlifting ve supplement özetleri, kavram açıklamaları, alt konular ve ilgili yayınlar |
+| `js/briefs.js`, `js/hypertrophy.js`, `js/techniques.js`, `js/nutrition.js`, `js/powerlifting.js`, `js/supplements.js`, `js/bulkcut.js`, `js/muscles.js`, `js/recovery.js`, `js/biomechanics.js`, `js/cardio.js`, `js/equipment.js`, `js/misc.js` | Kategori bazlı araştırma özetleri, kavram açıklamaları, alt konu filtreleri ve ilgili yayın eşlemeleri |
 | `js/ui.js` | Arayüz, dil seçimi ve filtreler |
 | `assets/images/` | Bölge görseli ve 22 egzersiz görsel tablosu |
 | `tests/check.mjs` | İçerik ve yerel dosya kontrolleri |

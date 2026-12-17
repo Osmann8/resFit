@@ -113,7 +113,7 @@ Günlük antrenman rahatlığını ve uzun vadeli kuvvet gelişimini ayrı takip
 Bacaklara atanan koşullar/Conditions assigned to legs
 Dengeli/Even distribution;Foliküler evre ağırlıklı/Follicular emphasis;Luteal evre ağırlıklı/Luteal emphasis;Antrenmansız kontrol/Untrained control
 `),
-registerTrial('21804427|Vispute · 2011|24|6 hafta/6 weeks|3','The effect of abdominal exercise on abdominal fat',`
+registerTrial('21804427|Vispute · 2011|24|6 hafta/6 weeks|12','The effect of abdominal exercise on abdominal fat',`
 Karın çalışmak karın yağını azalttı mı?/Did ab exercises reduce abdominal fat?
 Haftada beş gün yapılan karın egzersizlerinden sonra hem bel çevresi hem tekrar sayısı ölçüldü./After five days of ab work per week, researchers checked both waist size and reps.
 Altı hafta sonunda karın çalışanlar testte ortalama 47, çalışmayanlar 32 mekik yaptı. Buna rağmen karın çevresindeki yağda belirgin bir azalma görülmedi./Abdominal endurance improved. Measures of abdominal fat showed no significant reduction.
@@ -128,7 +128,7 @@ Karın dayanıklılığı hedefini aynı teknikle tamamladığın tekrarlarla ta
 Son testte ortalama mekik (curl-up) sayısı/Mean curl-ups at the final test
 Karın egzersizi/Ab exercises~47;Kontrol/Control~32
 `),
-registerTrial('26174323|Roberts · 2015|21|12 hafta/12 weeks|3','Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training',`
+registerTrial('26174323|Roberts · 2015|21|12 hafta/12 weeks|4','Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training',`
 Her antrenmandan sonra soğuk su kas gelişimini etkiledi mi?/Did cold water after every workout affect muscle growth?
 Bacak antrenmanını izleyen on dakika bir grupta soğuk suda, diğerinde bisiklette geçti./After leg workouts, one group spent ten minutes in cold water and the other on a bike.
 Her bacak antrenmanından sonra 10 dakika hafif bisiklet sürenlerin ön uyluk kası 12 haftada ortalama 309 g büyüdü. Aynı süre soğuk suda bekleyenlerde artış 103 g oldu. Ölçüm tek bacağa ait./Both groups grew their quadriceps. Easy cycling led to larger gains in muscle mass and strength.
@@ -143,7 +143,7 @@ Ara sıra alınan soğuk duşla her antrenmandan sonraki düzenli soğuk su bany
 Ön uyluk kas kütlesindeki ortalama artış/Mean gain in quadriceps mass
 Hafif bisiklet/Easy cycling~309~g;Soğuk su/Cold immersion~103~g
 `),
-registerTrial('27115137|Gillen · 2016|25|12 hafta/12 weeks|3','Twelve Weeks of Sprint Interval Training Improves Indices of Cardiometabolic Health Similar to Traditional Endurance Training despite a Five-Fold Lower Exercise Volume and Time Commitment',`
+registerTrial('27115137|Gillen · 2016|25|12 hafta/12 weeks|12','Twelve Weeks of Sprint Interval Training Improves Indices of Cardiometabolic Health Similar to Traditional Endurance Training despite a Five-Fold Lower Exercise Volume and Time Commitment',`
 10 ve 50 dakikalık bisiklet seansları kondisyonu nasıl etkiledi?/How did 10- and 50-minute rides affect fitness?
 Kısa seansın içinde toplam bir dakika çok yoğun efor vardı. Uzun seansta tempo sabitti./Short sessions included a total of one minute of intense effort. Longer sessions kept a steady pace.
 12 hafta sonunda hem 10 dakikalık aralıklı bisiklet seansları hem 50 dakikalık sabit tempolu seanslar, vücudun yoğun eforda kullanabildiği oksijen miktarını ortalama %19 artırdı./Peak oxygen uptake rose by an average of 19% in both training groups. The control group changed little.
@@ -158,7 +158,7 @@ Antrenmana ayıracağın zamanı hesaplarken bir dakikalık eforun yanı sıra �
 Zirve oksijen tüketimindeki artış/Increase in peak oxygen uptake
 10 dakika aralıklı/10 minutes with intervals~19~%;50 dakika sürekli/50 minutes with steady riding~19~%
 `),
-registerTrial('25794868|van der Horst · 2015|579|1 yıl/1 year|3','The preventive effect of the nordic hamstring exercise on hamstring injuries in amateur soccer players: a randomized controlled trial',`
+registerTrial('25794868|van der Horst · 2015|579|1 yıl/1 year|13','The preventive effect of the nordic hamstring exercise on hamstring injuries in amateur soccer players: a randomized controlled trial',`
 Nordic hamstring yapan takımlarda sakatlık azaldı mı?/Did teams doing Nordic curls have fewer hamstring injuries?
 40 amatör futbol takımında arka uyluk sakatlıklarının sıklığı ve şiddeti ayrı ayrı izlendi./Researchers tracked both frequency and severity of hamstring injuries across 40 amateur soccer teams.
 Nordic curl ekleyen takımlarda 1.000 oyuncu saati başına 0,25 arka uyluk sakatlığı görüldü. Normal çalışanlarda bu sayı 0,80’di. Sakatlananların ne kadar ağır yaralandığı ise benzerdi./Teams adding Nordic curls had fewer injuries per hour of play. Injury severity did not differ significantly.
@@ -233,7 +233,7 @@ Bir beslenme kaydını incelerken sunulan porsiyonla gerçekten tüketilen mikta
 İkişer haftalık menüler/Two-week menus
 Ultra işlenmiş/Ultra-processed;İşlenmemiş/Unprocessed
 `),
-registerTrial('42442697|Gavanda · 2026|23|12 hafta/12 weeks|2','Time-Restricted Eating during a Bulking Phase Is Associated with Reduced Fat Accumulation, while Muscle and Strength Gains Are Maintained: A 12-Wk Randomized Controlled Trial',`
+registerTrial('42442697|Gavanda · 2026|23|12 hafta/12 weeks|9','Time-Restricted Eating during a Bulking Phase Is Associated with Reduced Fat Accumulation, while Muscle and Strength Gains Are Maintained: A 12-Wk Randomized Controlled Trial',`
 Hacim döneminde sekiz saatlik yemek aralığı neyi değiştirdi?/What changed with an eight-hour eating window during a bulk?
 İki grup da kilo almayı hedefledi. Gruplardan biri planlanan kaloriye ulaşmakta zorlandı./Both groups aimed to gain weight. One struggled to reach its calorie target.
 Öğünlerini sekiz saate sığdıranlar daha az yağ kazandı. Ancak planladıklarından az kalori de aldılar. Kas ve kuvvet artışları saat sınırı olmayan gruba yakındı./Lean mass and strength gains were similar. The time-restricted group gained less fat but also ate below target.
@@ -248,7 +248,7 @@ Aralıklı oruçla ilgili bir çalışmayı okurken hedeflenen ve tüketilen ene
 Tahmini yağsız kütle artışı/Estimated fat-free mass gain
 Sekiz saatlik aralık/Eight-hour window~1.34~kg;Kontrol/Control~1.38~kg
 `),
-registerTrial('40796095|Bagherpour · 2025|32|8 hafta/8 weeks|2','High-Protein Time-Restricted Eating Alongside Resistance Training Reduces Adipose Tissue While Preserving Fat-Free Mass in Women With Overweight: A Randomized Controlled Trial',`
+registerTrial('40796095|Bagherpour · 2025|32|8 hafta/8 weeks|9','High-Protein Time-Restricted Eating Alongside Resistance Training Reduces Adipose Tissue While Preserving Fat-Free Mass in Women With Overweight: A Randomized Controlled Trial',`
 Kalori açığında protein ve öğün saatleri nasıl incelendi?/How did a trial separate protein and meal timing in a calorie deficit?
 Dört grup ağırlık antrenmanıyla farklı öğün saatlerini ve protein miktarlarını birleştirdi./Four groups combined resistance training with different eating schedules and protein intakes.
 Sekiz haftada tüm gruplar karın içindeki ve deri altındaki yağdan kaybetti. Daha fazla protein alan iki grupta yağ dışındaki ağırlık da arttı. Buna kasın yanında su da dahil./Visceral and subcutaneous fat declined in all four groups. Fat-free mass increased in both higher-protein groups.
@@ -278,7 +278,7 @@ Uyku ve beslenme kayıtlarını yan yana incelemek kendi düzenindeki değişiml
 Son iki haftadaki koşullar/Conditions in the final two weeks
 Uyku danışmanlığı/Sleep counseling;Olağan düzen/Usual routine
 `),
-registerTrial('32358310|Schwanbeck · 2020|46|8 hafta/8 weeks|3','Effects of Training With Free Weights Versus Machines on Muscle Mass, Strength, Free Testosterone, and Free Cortisol Levels',`
+registerTrial('32358310|Schwanbeck · 2020|46|8 hafta/8 weeks|11','Effects of Training With Free Weights Versus Machines on Muscle Mass, Strength, Free Testosterone, and Free Cortisol Levels',`
 Serbest ağırlıkla mı, makinelerle mi daha fazla kuvvet ve kas kazanıldı?/Did free weights or machines build more strength and muscle?
 İki grup sekiz hafta boyunca yalnızca serbest ağırlık veya yalnızca makinelerle çalıştı. Kas kalınlığı ve kuvvet testleri nasıl ayrıştı?/Two groups trained for eight weeks using only free weights or only machines. How did muscle thickness and strength compare?
 Pazı ve ön uyluk kasları serbest ağırlıkla da makinelerle de benzer oranda kalınlaştı. Serbest bench press ve squat kuvveti her iki grupta %11–19 arttı; yalnızca makine bench press testinde makine grubu öne geçti (%13,9’a karşı %8,6)./Biceps and thigh thickness grew similarly with free weights and machines. Free-weight bench press and squat strength rose 11–19% in both groups, while machine bench press strength improved more in the machine group (13.9% versus 8.6%).
