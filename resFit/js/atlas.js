@@ -41,11 +41,11 @@ c:'M73 279Q62 303 78 337L82 326Q96 330 94 300L89 280L83 292L79 279Z'
 }
 function figure(back,colors,crop='full'){
 const parts={...base,...back?rear:front}
-const paths=Object.entries(parts).map(([k,d])=>'<path fill="'+(colors[k]|| (k in base?'#262c32':'#424952'))+'" d="'+d+'"/>').join('')
+const paths=Object.entries(parts).map(([k,d])=>'<path fill="'+(colors[k]|| (k in base?'#2D2622':'#463C36'))+'" d="'+d+'"/>').join('')
 const box=crop==='chest'?'26 47 148 82':crop==='upper'?'9 0 182 214':'0 0 200 396'
-return '<svg class="human" viewBox="'+box+'" aria-hidden="true"><g stroke="#14171b" stroke-width="1.4" stroke-linejoin="round">'+paths+'<g transform="translate(200 0) scale(-1 1)">'+paths+'</g></g></svg>'
+return '<svg class="human" viewBox="'+box+'" aria-hidden="true"><g stroke="#151210" stroke-width="1.4" stroke-linejoin="round">'+paths+'<g transform="translate(200 0) scale(-1 1)">'+paths+'</g></g></svg>'
 }
-const hot='#ff684e',warm='#ffbf54',cool='#72b5ec'
+const hot='#D96B38',warm='#EEB480',cool='#B5DECC'
 function key(c,s,v=''){return '<div class="key"><i style="background:'+c+'"></i><span>'+s+'</span><b>'+v+'</b></div>'}
 function roleMap(x){
 let [a,b='']=(variants[x.id]||area[x.parent??x.id]).split('-'),colors={}

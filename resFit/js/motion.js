@@ -6,7 +6,7 @@ function bend(a,b,hint,upper=.314,lower=.343){
  const line=sub(b,a),d=len(line),v=unit(line),out=unit(add(hint,v,-dot(hint,v))),along=(upper*upper-lower*lower+d*d)/(2*d)
  return add(add(a,v,along),out,Math.sqrt(Math.max(0,upper*upper-along*along)))
 }
-const skin=0xced6df,midSkin=0xb8c3cf,pale=0xe4e9ed,dark=0x283341,shoe=0x354051,red=0xff704b,metal=0x647487,iron=0x363f4c,pad=0x394458,silver=0xa5b5c2,green=0xc1fa52
+const skin=0xe2d9cc,midSkin=0xcbc0b1,pale=0xf2ebe0,dark=0x2a2420,shoe=0x3b332d,red=0xd46735,metal=0x786e65,iron=0x38312c,pad=0x463d37,silver=0xb8ada0,green=0xeeb480
 function scene(id,t,phase){
 const obj=[]
 let gear=false
@@ -611,7 +611,7 @@ for(let s of [-1,1]){
  anatomy(s*.081,.711,.004,.013,.024,.017,midSkin)
  for(let k=0;k<3;k++)anatomy(s*.042,.302-k*.062,.087,.041,.039,.023,skin)
  anatomy(s*.085,.441,.079,.092,.078,.053,raw[id].g===5?skin:red)
- anatomy(s*.083,.5,.072,.087,.038,.043,raw[id].g===5?skin:0xff8961)
+ anatomy(s*.083,.5,.072,.087,.038,.043,raw[id].g===5?skin:0xeeb480)
  anatomy(s*.189,.514,0,.077,.08,.077,skin)
  anatomy(s*.102,.014,-.036,.083,.113,.088,dark)
  let a=H(.104*s,0,0),k,f,toe
@@ -761,7 +761,7 @@ function raster(w,h,cam){
  const pack=(r,g,b)=>0xff000000|(Math.min(255,b)|0)<<16|(Math.min(255,g)|0)<<8|Math.min(255,r)|0
  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
  let k=Math.max(0,1-((x/w-.5)**2*2.8+(y/h-.4)**2*1.9))
- bg[y*w+x]=pack(16+k*24,19+k*26,24+k*31)
+ bg[y*w+x]=pack(26+k*18,22+k*15,19+k*13)
  }
  function screen(p){let q=convert(p);return [w*.5+(q[0]-cx)*scale,h*.5-(q[1]-cy)*scale,q[2]]}
  for(let i=-12;i<=12;i++)for(let d=0;d<2;d++){
@@ -769,7 +769,7 @@ function raster(w,h,cam){
  let n=Math.ceil(Math.hypot(end[0]-start[0],end[1]-start[1]))
  for(let j=0;j<n;j++){
  let k=j/n,x=Math.floor(start[0]+(end[0]-start[0])*k),y=Math.floor(start[1]+(end[1]-start[1])*k)
- if(x>=0&&x<w&&y>=0&&y<h)bg[y*w+x]+=0x050504
+ if(x>=0&&x<w&&y>=0&&y<h)bg[y*w+x]+=0x050506
  }
  }
  function paint(items){

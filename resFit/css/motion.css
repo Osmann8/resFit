@@ -1,26 +1,29 @@
-.demo{margin:20px 0 17px;border-radius:17px;background:#0f1115;border:1px solid #353b42;overflow:hidden;isolation:isolate}
+.demo{margin:20px 0 17px;border-radius:17px;background:var(--surface-deep);border:1px solid var(--edge);overflow:hidden;isolation:isolate}
 .demo-top,.transport,.angles{display:flex;align-items:center}
 .demo-top{justify-content:space-between;gap:9px;flex-wrap:wrap;padding:11px 15px}
-.demo-top strong{font-size:16px;letter-spacing:-.02em}
-.angles{gap:3px;background:#23262a;border-radius:10px;padding:3px}
-.angles button{font-size:14px;padding:7px 11px;border-radius:7px;color:#c5c9ce}
-.angles [aria-pressed=true]{background:var(--lime);color:#101310;font-weight:700}
-.stage{position:relative;overflow:hidden}
+.demo-top strong{font-size:16px;letter-spacing:-.02em;color:var(--ink)}
+.angles{gap:3px;background:var(--surface-alt);border-radius:10px;padding:3px}
+.angles button{font-size:14px;padding:7px 11px;border-radius:7px;color:var(--sub)}
+.angles [aria-pressed=true],.angles [aria-pressed=true]:hover{background:var(--btn);color:var(--btn-ink);font-weight:700}
+.stage{position:relative;overflow:hidden;background:var(--hdr)}
 .stage canvas{width:100%;height:auto;display:block;object-fit:contain;max-height:55dvh}
-.stage .phase,.stage .wide{position:absolute;top:10px;display:grid;place-items:center;background:#080b10b8;border-radius:9px}
-.phase{left:11px;padding:7px 10px;font-size:14px;color:#e6eaef}
+.stage .phase,.stage .wide{position:absolute;top:10px;display:grid;place-items:center;background:#151210cc;color:var(--ink);border:1px solid #EFE8DC22;border-radius:9px}
+.phase{left:11px;padding:7px 10px;font-size:14px;color:var(--ink)}
 .stage .wide{right:11px;width:36px;height:36px}
+.stage .wide:hover{background:var(--btn);border-color:var(--btn);color:var(--btn-ink)}
 .transport{padding:12px 16px;gap:14px}
-.transport input{accent-color:var(--lime);min-width:0;cursor:pointer;height:24px;margin:0}
-.transport input:focus-visible{outline:1px solid var(--lime)!important}
-.transport button{display:grid;place-items:center;min-width:34px;height:34px;font-weight:700;border-radius:8px;font-size:14px}
-.transport .play{background:var(--lime);color:#0d1510;border-radius:100%}
-.transport .speed{background:#282c31;min-width:52px}
-.demo .demo-cue{padding:12px 17px;margin:0;border-top:1px solid #272a30;font-size:15px;color:#dce2e9;line-height:1.45}
+.transport input{accent-color:var(--accent);min-width:0;cursor:pointer;height:24px;margin:0}
+.transport input:focus-visible{outline:1px solid var(--accent)!important}
+.transport button{display:grid;place-items:center;min-width:34px;height:34px;font-weight:700;border-radius:8px;font-size:14px;color:var(--ink)}
+.transport .play{background:var(--btn);color:var(--btn-ink);border-radius:100%}
+.transport .play:hover{background:var(--btn-hover);color:var(--btn-ink)}
+.transport .speed{background:var(--surface-alt);border:1px solid var(--edge);min-width:52px}
+.transport .speed:hover{border-color:var(--accent);color:var(--accent)}
+.demo .demo-cue{padding:12px 17px;margin:0;border-top:1px solid var(--edge);background:var(--surface);font-size:15px;color:var(--ink-soft);line-height:1.45}
 .demo-zoom{width:min(97vw,1180px);max-height:96dvh}
 .demo-zoom>.demo{margin:0}
 .demo-zoom>:not(.demo):not(.line){display:none}
 .demo-zoom .stage canvas{max-height:calc(96dvh - 280px)}
 @media(max-width:550px){.demo-top{padding:10px 12px;gap:8px}.demo-top strong{font-size:15px}.angles button{padding:6px 8px}.transport{gap:8px;padding:8px}.demo .demo-cue{padding:10px 12px;font-size:14px}.demo-zoom{padding:8px}.demo-zoom .stage canvas{max-height:none}.demo .stage .phase{font-size:12px;padding:4px;top:5px;left:6px}.stage .wide{top:5px;right:6px;width:29px;height:29px}}
-@media(max-height:520px) and (orientation:landscape){.demo-zoom>.line,.demo-zoom .demo-cue,.demo-zoom .demo-top strong{display:none}.demo-zoom{padding:0;width:min(98vw,calc(151dvh - 96px));max-height:99dvh}.demo-zoom .demo-top{position:absolute;bottom:55px;left:3px;z-index:2;padding:2px}.demo-zoom .stage canvas{max-height:calc(99dvh - 60px)}.demo-zoom .transport{padding:8px 12px}}
-.entry .motion-tag{display:block;color:#bdcce0;font-size:13px;margin-top:7px;font-weight:500}
+@media(max-height:520px) and (orientation:landscape){.demo-zoom>.line,.demo-zoom .demo-cue,.demo-zoom .demo-top strong{display:none}.demo-zoom{padding:0;width:min(98vw,calc(151dvh - 96px));max-height:99dvh}.demo-zoom .demo-top{position:absolute;bottom:55px;left:3px;z-index:2;padding:2px;background:#151210e6;border-radius:10px}.demo-zoom .stage canvas{max-height:calc(99dvh - 60px)}.demo-zoom .transport{padding:8px 12px}}
+.entry .motion-tag{display:block;color:var(--mint);font-size:13px;margin-top:7px;font-weight:500}

@@ -75,7 +75,7 @@ function chestSelector(){
  const areas=topics().slice(1)
  const slices=['M12 24Q28 10 52 14L51 29Q35 23 12 33Z','M12 33Q35 23 51 29L51 42Q27 39 14 46Z','M14 46Q27 39 51 42L51 55Q29 63 14 46Z']
  return '<div class="pecGrid">'+areas.map((t,i)=>{
- const paths=slices.map((d,k)=>'<path fill="'+(i===k||i===3?'#c1fa52':'#000')+'" opacity="'+(i===k||i===3?'.61':'.28')+'" d="'+d+'"/>').join('')
+ const paths=slices.map((d,k)=>'<path fill="'+(i===k||i===3?'#C96734':'#151210')+'" opacity="'+(i===k||i===3?'.68':'.34')+'" d="'+d+'"/>').join('')
  return '<button aria-pressed="'+(sub===t)+'" onclick="choose(1,'+(sub===t?0:i+1)+')"><span class="pecImage"><svg viewBox="0 0 105 69" aria-hidden="true">'+paths+'<g transform="translate(105 0) scale(-1 1)">'+paths+'</g></svg></span><strong>'+L(t)+'</strong><small>'+count(raw.filter(x=>x.g===0&&x.t===t).length)+'</small></button>'
  }).join('')+'</div><p class="explain">'+L('Fotoğrafta bir bölgeye dokun. Renkler yaklaşık vurguyu gösterir. Orta ve alt göğüs aynı kasın örtüşen bölgeleridir./Tap a photo to filter. Highlights show approximate emphasis. Mid and lower chest are overlapping regions of the same muscle.')+'</p>'
 }
