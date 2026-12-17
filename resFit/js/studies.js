@@ -11,7 +11,7 @@ trials.push(
 registerTrial('36199287|Plotkin · 2022|38|8 hafta/8 weeks|3','Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations',`
 İlerlemek için ağırlığı mı, tekrarı mı artırmalı?/More weight or more reps to progress?
 Aynı dört bacak hareketini yapan iki grup, antrenmanı zorlaştırmak için farklı yollar denedi./Two groups made the same four leg exercises harder in different ways.
-Squat ağırlığını artıranlar sekiz haftada ortalama 21,8 kg, aynı kiloyla daha çok tekrar yapanlar 19,3 kg daha fazla kaldırdı. İki yöntem de işe yaradı. Birinin daha iyi olduğu netleşmedi./Both groups got stronger. Adding weight had a small edge in squat strength, but the practical importance was uncertain.
+Sekiz haftada iki ilerleme yolu da işe yaradı: ağırlığı artıranlar squatta ortalama 21,8 kg, aynı kiloyla tekrar sayısını artıranlar 19,3 kg güçlendi ve bacak kasları benzer büyüdü. Yani bir sonraki plaka veya dambıl ağır geliyorsa tekrar artırmak da güçlü bir ilerleme yoludur./Both progression paths worked over eight weeks: adding weight raised squat max by 21.8 kg and adding reps raised it by 19.3 kg, with similar leg muscle growth. Adding reps is an effective option when the next weight jump feels too heavy.
 Salondaki bir sonraki dambıl fazla ağır gelirse aynı kiloyla daha çok tekrar yapmak da gelişim sağlar mı?/If the next dumbbell feels too heavy, can extra reps with the current weight still drive progress?
 Bir grup tekrar aralığını koruyup ağırlığı artırdı. Diğeri aynı ağırlıkla giderek daha fazla tekrar hedefledi./One group added load within a fixed rep range. The other aimed for more reps with the same weight.
 En az bir yıldır bacak çalışan 43 kişi rastgele gruplara ayrıldı. Ağırlık grubunda 21, tekrar grubunda 17 kişi deneyi tamamladı./Researchers randomly assigned 43 people with at least a year of lower-body training. Twenty-one in the load group and 17 in the reps group finished.
@@ -278,20 +278,20 @@ Uyku ve beslenme kayıtlarını yan yana incelemek kendi düzenindeki değişiml
 Son iki haftadaki koşullar/Conditions in the final two weeks
 Uyku danışmanlığı/Sleep counseling;Olağan düzen/Usual routine
 `),
-registerTrial('29851569|Blanchfield · 2018|11|2 koşul/2 conditions|4|paired','The influence of an afternoon nap on the endurance performance of trained runners',`
-Öğleden sonra kestirmek akşam koşusuna yaradı mı?/Did an afternoon nap help the evening run?
-Sabah antrenmanı yapan koşucular bir gün kestirdi, diğer gün akşama kadar uyanık kaldı./After a morning workout, runners napped on one occasion and stayed awake on the other.
-Öğleden sonra ortalama 20 dakika uyuyan koşucular akşam yüksek tempoyu 596 saniye, uyumadıkları gün 589 saniye sürdürebildi. Yedi saniyelik fark kestirmenin faydasını gösterecek kadar net değildi./Across all runners, the nap made no statistically significant difference to running time.
-Aynı günün ikinci antrenmanında kısa bir uyku yüksek tempoyu korumaya yardımcı olur mu?/Can a brief nap help sustain a hard pace during a second workout on the same day?
-Her koşucunun iki günü karşılaştırıldı. Böylece kişisel dayanıklılık farkları sonuçları daha az etkiledi./Each runner provided both results, reducing the influence of differences in endurance between runners.
-Antrenmanlı 11 erkek koşucu iki koşulu rastgele sırayla tamamladı. Sabahları koşu bandında 30 dakika koştular./Eleven trained male runners completed both conditions in random order. Each morning they ran for 30 minutes on a treadmill.
-Kestirme gününde koşucular öğleden sonra ortalama 20 dakika uyudu. Akşam önce 20 dakika orta tempoda koştular, ardından hız yükseldi./On nap days runners slept for an average of 20 minutes. Evening sessions began with 20 minutes at a moderate pace before the speed increased.
-Grafikte yalnızca son yüksek tempolu bölümde koşuyu sürdürebildikleri süre var./The chart covers only the time runners sustained the final high-intensity stage.
-Ortalamalar arasında yedi saniye vardı. Gece daha az uyuyanlarda kestirmeden sonra daha fazla iyileşme eğilimi görüldü./The means were seven seconds apart. Runners who slept less overnight tended to improve more after a nap.
-Yalnızca 11 kişiyle gözlenen bu ilişki, belirli bir uyku süresinin altındaki herkese fayda garantisi vermez./This pattern in 11 people cannot guarantee a benefit below any particular sleep threshold.
-İkinci koşunun nasıl geçtiğini değerlendirirken önceki gece ne kadar uyuduğunu da kaydet./When reviewing the second run, record the previous night’s sleep as well.
-Yüksek tempoda geçen ortalama süre/Mean time at the hard pace
-Kestirme/Nap~596~s;Kestirme yok/No nap~589~s
+registerTrial('32358310|Schwanbeck · 2020|46|8 hafta/8 weeks|3','Effects of Training With Free Weights Versus Machines on Muscle Mass, Strength, Free Testosterone, and Free Cortisol Levels',`
+Serbest ağırlıkla mı, makinelerle mi daha fazla kuvvet ve kas kazanıldı?/Did free weights or machines build more strength and muscle?
+İki grup sekiz hafta boyunca yalnızca serbest ağırlık veya yalnızca makinelerle çalıştı. Kas kalınlığı ve kuvvet testleri nasıl ayrıştı?/Two groups trained for eight weeks using only free weights or only machines. How did muscle thickness and strength compare?
+Pazı ve ön uyluk kasları serbest ağırlıkla da makinelerle de benzer oranda kalınlaştı. Serbest bench press ve squat kuvveti her iki grupta %11–19 arttı; yalnızca makine bench press testinde makine grubu öne geçti (%13,9’a karşı %8,6)./Biceps and thigh thickness grew similarly with free weights and machines. Free-weight bench press and squat strength rose 11–19% in both groups, while machine bench press strength improved more in the machine group (13.9% versus 8.6%).
+Serbest ağırlıklar denge gerektirir, makineler ise sabit bir hat sunar. Bu fark sekiz haftada gerçek kas büyümesini değiştirir mi?/Free weights demand balance while machines guide the path. Does that difference change actual muscle growth over eight weeks?
+Bir grup bütün egzersizlerini bar ve dambılla, diğer grup makinelerle yaptı. Haftalık set ve tekrar aralıkları eşit tutuldu./One group did every lift with barbells and dumbbells while the other used machines with matched sets and rep ranges.
+26’sı kadın 46 genç yetişkin rastgele iki gruba ayrıldı ve sekiz hafta boyunca her kas grubunu haftada iki ila üç kez, üç ila dört set çalıştırdı./Forty-six young adults (26 women) were randomized to train each muscle group two to three times weekly for three to four sets over eight weeks.
+Başlangıçta ve sekizinci haftada ultrasonla pazı ve ön uyluk kalınlığı ölçüldü; ayrıca serbest ağırlık ve makine kuvvet testleri yapıldı./Ultrasound measured biceps and quadriceps thickness at baseline and week eight alongside free-weight and machine strength tests.
+Antrenman sonrası tükürükteki serbest testosteron artışı serbest ağırlık çalışan erkeklerde daha yüksekti; ancak bu kısa hormon sıçraması daha fazla kas büyümesine dönüşmedi./Post-workout salivary free testosterone rose more in men lifting free weights, yet that transient hormone spike did not produce greater muscle growth.
+Makine grubunun tek üstünlüğü kendi çalıştığı makine testinde görüldü. Yani kuvvet artışı hangi ekipmanı çalışıyorsan ona özgü gelişti./The machine group’s sole edge appeared on its practiced machine test, showing strength gains were specific to the tool trained.
+Sekiz haftalık bu deney yıllar süren gelişimi veya sakatlık oranlarını karşılaştırmadı./This eight-week trial did not compare multi-year progress or injury rates.
+Kas geliştirmek için iki ekipman türü de işe yarar; hangi harekette güçlenmek istiyorsan o ekipmanı programında tut./Both free weights and machines build muscle; include the specific tool you want to get stronger on.
+Makine bench press kuvvet artışı/Machine bench press strength gain
+Makine grubu/Machine group~13.9~%;Serbest ağırlık/Free weights~8.6~%
 `),
 registerTrial('31246714|Roberts · 2019|9|3 koşul/3 conditions|4|paired','Extended Sleep Maintains Endurance Performance Better than Normal or Restricted Sleep',`
 Üç gece daha uzun uyumak bisiklet performansını değiştirdi mi?/Did three longer nights change cycling performance?
@@ -308,7 +308,7 @@ Performans kaydına antrenman öncesindeki birkaç gecenin uyku sürelerini de e
 Dördüncü gün · ortalama bitiş süresi/Day four · mean finish time
 Uzatılmış uyku/Extended sleep~56.8~min;Normal uyku/Normal sleep~58.7~min
 `),
-registerTrial('25926415|Snijders · 2015|44|12 hafta/12 weeks|1','Protein Ingestion before Sleep Increases Muscle Mass and Strength Gains during Prolonged Resistance-Type Exercise Training in Healthy Young Men',`
+registerTrial('25926415|Snijders · 2015|44|12 hafta/12 weeks|2','Protein Ingestion before Sleep Increases Muscle Mass and Strength Gains during Prolonged Resistance-Type Exercise Training in Healthy Young Men',`
 Yatmadan önce protein alan grupta ne değişti?/What changed in the bedtime protein group?
 Gece içeceğiyle daha fazla protein alan grup daha çok gelişti. Peki deney saatin etkisini ayırabildi mi?/The group receiving extra protein at night gained more. Could the trial isolate the effect of timing?
 12 hafta boyunca yatmadan önce 27,5 g ek protein içenlerin ön uyluk kası daha çok büyüdü. Diğer grup kalorisiz içecek aldı. Aynı proteini gündüz almanın sonucu değiştireceğini bu deney söylemiyor./The protein drink group gained more quadriceps size and strength. No group received the same protein during the day.

@@ -2,7 +2,7 @@ const trialTitles={"10449017":"Performance and muscle fiber adaptations to creat
 const trialTopics=['Tümü/All','Kreatin ve supplementler/Creatine and supplements','Protein ve beslenme/Protein and nutrition','Antrenman/Training','Uyku/Sleep','Steroidler ve hormonlar/Steroids and hormones','Hipertrofi/Hypertrophy','Antrenman teknikleri/Training techniques','Powerlifting/Powerlifting']
 let research=false,filterStudy=0
 const trials=`
-24015719|1|Volek · 2013|63|9 ay/9 months
+24015719|2|Volek · 2013|63|9 ay/9 months
 Protein tozu fark yarattı mı?/Did whey protein make a difference?
 Yağsız kütle artışı/Lean mass gain
 Whey proteini/Whey protein~3.3~kg;Soya proteini/Soy protein~1.8~kg;Karbonhidrat/Carbohydrate~2.3~kg
@@ -16,7 +16,7 @@ Kreatin/Creatine~24~%;Plasebo/Placebo~16~%
 12 haftada kreatin alanların bench press’te kaldırdığı en yüksek ağırlık %24, aynı programı kreatinsiz yapanlarınki %16 arttı. Squat artışları da %32 ve %24 oldu./The creatine group gained more strength on both bench press and squat.
 Ağırlık antrenmanı deneyimi olan erkekler rastgele kreatin (10 kişi) ve plasebo (9 kişi) gruplarına ayrıldı. Çift kör deneyde aynı ağır antrenman programını izlediler. Squat kuvveti sırasıyla %32 ve %24 arttı./Trained men were randomized to creatine (10) or placebo (9) in a double-blind lifting study. Both followed the same heavy training program. Squat strength rose by 32% and 24% respectively.
 Örneklem küçük ve yalnızca antrenmanlı erkeklerden oluşuyor. Yüzdeler başlangıç kuvvetine göre grup ortalamaları./The sample was small and limited to trained men. Percentages reflect group averages relative to baseline strength.
-23486511|1|Arnarson · 2013|161|12 hafta/12 weeks
+23486511|2|Arnarson · 2013|161|12 hafta/12 weeks
 İleri yaşta ek whey proteini/Extra whey in older adults
 Yağsız kütle ve kuvvet/Lean mass and strength
 Antrenman sonrası whey/Post-workout whey;Eş kalorili karbonhidrat/Equal-calorie carbohydrate

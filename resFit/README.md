@@ -4,8 +4,8 @@ Türkçe ve İngilizce egzersiz kütüphanesi, antrenman programları ve spor ar
 
 - 16 kategoride 160 hareket, harekete özgü görseller ve form animasyonları
 - Üç seviye ve bölge önceliklerine göre 27 antrenman programı
-- Kaynak bağlantıları ve karşılaştırmalarla 301 araştırma
-- Hipertrofi için 50, antrenman teknikleri için 40, protein ve beslenme için 50, powerlifting için 40 ve kreatin-supplementler için 50 yeni yayın ile alt konu filtreleri
+- Kaynak bağlantıları ve karşılaştırmalarla 283 araştırma
+- Hipertrofi, antrenman teknikleri, protein ve beslenme, powerlifting ve kreatin-supplementler kategorilerinde alt konu filtreleri
 - Steroidler filtresinde 21 yayından derlenen 18 araştırma yazısı
 - Egzersiz ve program kaydetme, dil seçimi ve kafein zamanlama hesaplayıcısı
 

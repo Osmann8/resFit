@@ -8,7 +8,7 @@ function experiment(header,title,content){
 experiment('1997148|Ostrowski · 1997|27|10','The Effect of Weight Training Volume on Hormonal Output and Muscular Size and Function',`
 Hareket başına 1, 2 veya 4 set yapmak neyi değiştirdi?/What changed with one, two or four sets per exercise?
 Aynı hareketleri yapan üç grup, hareket başına 1, 2 veya 4 set yaptı. İki kat set, iki kat gelişim sağladı mı?/Three groups did the same exercises for one, two or four sets each. Did twice the work deliver twice the gains?
-10 hafta sonunda bir, iki ve dört set yapanların hepsi güçlendi ve kasları büyüdü. Dört set yapanların iki set yapanlardan daha çok geliştiği netleşmedi. Üç set yapan ayrı bir grup yoktu./This trial directly compared two and four sets. All three groups gained size and strength. Researchers found no statistically significant differences between groups. They did not test whether two maximal-load sets were superior.
+10 hafta sonunda hareket başına 1, 2 veya 4 set yapanların hepsi güçlendi ve kasları büyüdü. Dört set yapmak (kas başına haftada 12 set), iki sete (haftada 6 set) kıyasla anlamlı ek kas veya kuvvet kazancı sağlamadı./After ten weeks, one, two and four sets per exercise all built muscle and strength. Doing four sets (12 weekly sets per muscle) did not add statistically greater gains than two sets (6 weekly sets).
 Diyelim ki 8 tekrar yaptın, dinlendin ve 8 tekrar daha yaptın. Bu 2 set, toplam 16 tekrar eder. Aynı ağırlıkla 4 set 8 tekrar yaparsan 32 tekrara çıkarsın. Bu örnek set sayısını gösteriyor. Deneyde tekrar hedefleri haftalara göre değişti./Imagine doing eight repetitions, resting, then doing eight more. That is two sets and 16 reps. Four sets of eight at the same load would total 32 reps. This is an illustration. Rep targets in the study changed over time.
 Bir tekrar maksimumu, doğru formla bir kez kaldırabildiğin en yüksek ağırlıktır. Tükeniş ise o anda bir düzgün tekrar daha çıkaramaman demektir. Daha hafif bir ağırlıkla da tükenebilirsin. Araştırmacılar yük planını gruplarda aynı tutarak set sayısının etkisini ayırmaya çalıştı./A one-repetition maximum is the heaviest load you can lift once with good form. Failure means you cannot finish another good rep at that moment. You can reach failure with lighter weights too. Researchers kept the loading plan consistent to isolate set count.
 Bir ila dört yıldır ağırlık çalışan 27 erkek rastgele üç gruba ayrıldı. Hepsi 10 hafta boyunca haftada dört gün çalıştı. Hareketler ve yükün haftalar içinde nasıl değişeceği ortaktı./Twenty-seven men with one to four years of lifting experience were randomly assigned to three groups. All trained four days a week for ten weeks using the same exercises and planned changes in intensity.
@@ -23,7 +23,7 @@ Kas grubu başına haftalık set sayısı · uygulanan program/Weekly sets per m
 experiment('22518835|Mitchell · 2012|18|10','Resistance exercise load does not determine training-mediated hypertrophic gains in young men',`
 Ağır kilo mu, daha çok tekrar mı?/Heavy loads or more reps?
 Maksimumun %30’u ve %80’i ile diz açma. Kas hacmi ve kuvvet testleri farklı bir hikâye anlatıyor./Leg extensions at 30% and 80% of maximum. Size and strength tests tell different stories.
-Üçer set yapanlarda ön uyluk kası hafif ağırlıkla %6,8, ağır ağırlıkla %7,2 büyüdü. Ağır ağırlıkla tek sette artış %3,2 oldu. Büyüme farkı belirsizdi ama ağır çalışanlar tek tekrarda daha çok güçlendi./All three conditions increased muscle volume. Growth differences were inconclusive. Heavier training led to greater gains on the dynamic maximum strength test.
+Tükenişe kadar üç set yapıldığında çok hafif ağırlık (%30 yük) ile ağır ağırlık (%80 yük) ön uyluğu neredeyse aynı oranda büyüttü (%6,8’e karşı %7,2). En ağır tek tekrar kuvvetini ise ağır ağırlık belirgin daha fazla artırdı; tek ağır set (%3,2) üç setin gerisinde kaldı./Taken to failure for three sets, light loads (30% max) and heavy loads (80% max) grew the quadriceps nearly identically (6.8% versus 7.2%). Heavy loads clearly built more one-rep max strength, while a single heavy set (3.2%) trailed three sets.
 Bir makinede tek tekrar en yüksek ağırlığın 50 kg ise bunun %30’u 15 kg, %80’i 40 kg eder. Hafif yükle aynı zorluğa ulaşmak genellikle daha çok tekrar gerektirir./If your heaviest single on a machine is 50 kg, 30% is 15 kg and 80% is 40 kg. Getting to the same effort with lighter weights usually takes more reps.
 Üçer set yapan koşulları karşılaştırınca yük değişiyor. %80 ile çalışan iki koşulu karşılaştırınca set sayısı değişiyor. Her bacak tek bir yöntem uyguladı./Compare both three-set conditions to examine load. Compare the two conditions at 80% to examine set count. Each leg followed one protocol.
 18 genç erkeğin her bacağı üç yöntemden birine rastgele atandı. Kişi başına iki yöntem uygulandı. Haftada üç kez, 10 hafta çalıştılar./Each leg of 18 young men was randomly assigned to one of three methods. Each man tried two methods, training three times weekly for ten weeks.
@@ -53,7 +53,7 @@ Hareket başına set/Sets per exercise
 experiment('37796222|Enes · 2024|31|12','Effects of Different Weekly Set Progressions on Muscular Adaptations in Trained Males: Is There a Dose-Response Effect?',`
 İki haftada bir set eklemek işe yarıyor mu?/Does adding sets every two weeks help?
 Deneyimli sporcularda squat kuvveti ile uyluk büyümesi aynı yanıtı vermedi./Squat strength and thigh growth gave different answers in experienced lifters.
-İki haftada bir haftalık programa 6 set ekleyenler, 4 set ekleyenlerden ve setleri sabit tutanlardan daha çok squat kuvveti kazandı. Uyluk kasında aynı üstünlük netleşmedi./Squat strength rose most in the group adding the most sets. Differences in muscle size were inconclusive.
+İki haftada bir haftalık programa 6 set ekleyenler, 4 set ekleyenlerden ve sabit setle devam edenlerden daha fazla squat kuvveti kazandı. Buna karşılık aynı ek setler 12 haftada uyluk kas boyutunda belirgin bir ek üstünlük yaratmadı./Adding six sets every two weeks built more squat strength than adding four sets or keeping sets constant, whereas those extra sets did not produce a clear extra advantage in thigh muscle size over 12 weeks.
 Hep aynı sayıda setle devam etmek mi, antrenman ilerledikçe daha fazla iş yapmak mı? Bu deney haftalık set sayısının zamanla değişmesine odaklandı./Keep the same number of sets or do more over time? This trial examined changes in weekly workload.
 Sabit grup karşılaştırma noktası sağladı. İki farklı artış hızı, daha hızlı set eklemenin ek fayda getirip getirmediğini sınadı./A constant group served as a reference. Two progression rates tested whether increasing sets faster added a benefit.
 Ortalama beş yıllık deneyime sahip 31 erkek rastgele üç gruba ayrıldı. Hazırlık sonrasında 12 hafta boyunca haftada iki alt vücut seansı yaptılar./Thirty-one men with about five years of experience were randomized to three groups. Following preparation they completed two lower-body sessions a week for 12 weeks.
@@ -68,7 +68,7 @@ Sabit/Constant;+4 set/+4 sets;+6 set/+6 sets
 experiment('24149379|Simão · 2010|31|12','Influence of exercise order on maximum strength and muscle thickness in untrained men',`
 Kolların gerideyse antrenmana curl ile mi başlamalısın?/Should you start with curls if your arms lag?
 Bir grup bench press ile, diğeri pazıyla başladı. Sona kalan harekette ne oldu?/One group began with bench presses and the other with curls. What happened to the last exercise?
-Önce curl yapmanın pazıyı daha fazla büyüttüğü gösterilemedi. Ancak 12 haftada sona bırakılan harekette kuvvet artışı daha belirsizdi. Sıralama özellikle hangi harekette güçlenmek istediğinle ilgili olabilir./Putting a priority lift first may help strength in that lift. Starting with curls did not establish a clear arm growth advantage.
+Antrenmana önce curl ile başlamak 12 haftada pazıyı daha fazla büyütmedi; ancak her iki grupta da antrenmanın sonuna bırakılan hareketin kuvvet gelişimi geri kaldı. Yani hangi harekette güçlenmek istiyorsan ona dinçken başlamak daha etkili./Starting with curls did not grow the biceps more over 12 weeks, but in both groups the lift placed last showed weaker strength gains. Placing your priority strength lift first when fresh makes practical sense.
 Önce sırt çekişleri yaptığında pazın da yorulabilir. Curl hareketine dinç başlamak kuvvet gelişimini değiştirir mi?/Pulling exercises can tire the biceps. Would starting curls fresh change strength gains?
 İki grup aynı listeyi ters sırayla yaptı. Üçüncü grup antrenman yapmadan izlenerek zaman içinde kendiliğinden oluşabilecek değişimleri görmeye yardımcı oldu./Two groups used the same list in reverse orders. A nontraining group helped account for changes over time.
 Ağırlık antrenmanı deneyimi olmayan 31 erkek rastgele üç gruba ayrıldı. Antrenman programı 12 hafta sürdü./Thirty-one untrained men were randomly assigned to three groups. Training lasted 12 weeks.
@@ -110,7 +110,7 @@ Deneyin ikinci kısmında zorlayıcı bir indirme çalışmasının ardından ik
 Arka uyluk hacmindeki artış/Hamstring volume gain
 Oturarak/Seated~14~%;Yüzüstü/Prone~9~%
 `)
-experiment('31230110|Kubo · 2019|17|10','Effects of squat training with different depths on lower limb muscle volumes',`
+addedTrials.push(registerTrial('31230110|Kubo · 2019|17|10 hafta/10 weeks|8','Effects of squat training with different depths on lower limb muscle volumes',`
 Squatta ne kadar aşağı inmek fark yaratır?/Does squat depth matter?
 Tam ve yarım squat, kalça ve ön uylukta farklı sonuçlar verdi./Full and half squats showed different patterns for glutes and thighs.
 10 haftada büyük kalça kası tam squat yapanlarda %6,7, yarım squat yapanlarda %2,2 büyüdü. Ön uyluktaki toplam büyüme ise birbirine yakındı./Full squats produced greater gluteus maximus and adductor growth. Total knee extensor growth was similar.
@@ -124,7 +124,7 @@ Bu 17 kişilik deneyde sakatlanma riski karşılaştırılmadı. Herkes için zo
 Kalça gelişimi önceliğinse kontrol edebildiğin rahat hareket aralığını değerlendir. Sandalyeye çömelmede sandalye yüksekliği de hareket yolunu değiştirir./If glutes are a priority, consider the comfortable range you can control. Chair height also changes the range of a chair squat.
 Büyük kalça kası hacmindeki artış/Gluteus maximus volume gain
 Tam squat/Full squat~6.7~%;Yarım squat/Half squat~2.2~%
-`)
+`))
 experiment('38156065|Kinoshita · 2023|14|12','Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training',`
 Baldır için ayakta mı, oturarak mı?/Standing or seated calf raises?
 Dizi bükünce baldırdaki iki kas neden farklı tepki veriyor?/Why might two calf muscles react differently to bending the knee?
